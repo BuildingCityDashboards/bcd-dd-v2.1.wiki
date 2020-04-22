@@ -1,6 +1,6 @@
 Welcome to the bcd-dd-v2.1 wiki!
 
-# Design patterns
+# Design patterns and practices
 
 ## Asynchronous fetching
 ### Libraries
